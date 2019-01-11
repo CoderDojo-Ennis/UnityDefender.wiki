@@ -95,7 +95,7 @@ We're going to use our 2D painting software to create a black and white grid tex
 
 1. Just below that, click the **Edit Terrain Layers** button and select **Create Layer** and choose your new _TerrainGrid.png_ image. This will create a new asset in the project called "NewLayer". Rename this to "TerrainGridLayer".
 
-1. With this layer asset selected change the **Tiling Settings - Size ** X, and Y values both to 10. This means that our texture is meant to cover a 10m square area on the terrain.
+1. With this layer asset selected change the **Tiling Settings - Size** X, and Y values both to 10. This means that our texture is meant to cover a 10m square area on the terrain.
 
 1. Play with the **Smoothness** value to get an effect you like. Lower values are dull like paper, and higher values are shiny like plastic. I'm leaving mine in the middle. and it now looks like this:
 
