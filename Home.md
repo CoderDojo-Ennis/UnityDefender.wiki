@@ -9,4 +9,5 @@ Nasty aliens are coming to our planet and capturing our people. Once they take t
 So you have an idea of roughly what style we'll be working with, this is how we will be making it look in the tutorial. You of course are welcome to change the styling of your own version.
 ![Our Game](https://raw.githubusercontent.com/CoderDojo-Ennis/UnityDefender/master/Docs/Screenshot1.jpg)
 
-
+## Let's Begin
+Use this wiki's page index to view the next steps. These will be presented in order. Start out with **00 Tools Needed**.
