@@ -1,4 +1,4 @@
-# Project Overview
+# [Project Overview](http://tiny.cc/dojodefender)
 In this tutorial we will make a game that will start out based on the 1980 Williams arcade game _**Defender**_. But we will take suggestions from the participants on how we would like to make our game unique. This project will evolve each week based on our progress and where the participants want to take it.
 
 ## The Original Story
