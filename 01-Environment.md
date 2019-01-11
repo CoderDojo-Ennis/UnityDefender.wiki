@@ -1,0 +1,1 @@
+In this step we'll set-up our our sky and ground for the play area.
