@@ -31,7 +31,9 @@ To avoid comparability problems, please have the exact versions of the following
 
 1. Open up the **Fork** program and select **File - Clone**
 
-2. For the **Repository Url** paste in this value: `https://github.com/CoderDojo-Ennis/UnityDefender.git`
+2. For the **Repository Url** paste in this value:
+
+   `https://github.com/CoderDojo-Ennis/UnityDefender.git`
 
    For **Parent Folder** select the location on your computer where you like to keep things. This could be your documents folder.
 
