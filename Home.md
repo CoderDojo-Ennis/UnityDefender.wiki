@@ -3,8 +3,10 @@ In this tutorial we will make a game that will start out based on the 1980 Willi
 
 ## The Original Story
 Nasty aliens are coming to our planet and capturing our people. Once they take them to their mother-ship, the people are mutated and join in on the alien invasion. _(Space Zombies?)_ You must fly your ship to defend the people on the ground from the attacking aliens.
-[View Original Game on YouTube](https://www.youtube.com/watch?v=gss3lxeqCok)
+
 ![Original Screenshot](Images/defender.jpg)
+
+[View Original Game on YouTube](https://www.youtube.com/watch?v=gss3lxeqCok)
 
 ## Screenshot of the game we will be making
 So you have an idea of roughly what style we'll be working with, this is how we will be making it look in the tutorial. You of course are welcome to change the styling of your own version.
