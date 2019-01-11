@@ -74,3 +74,30 @@ And your Game Window should now look something like this:
 
    ![Mountains](Images/02_Mountains4.jpg)
 
+# Create a Grid Texture
+We're going to use our 2D painting software to create a black and white grid texture to apply to the terrain to give it a good 1980s computer vibe.
+
+1. Open up the **GIMP** image editing program.
+
+1. Select **File - New** and set the image width and height both to 256 and the units drop down to px. It's important when making games to size your images in pixels in powers of two. This means that images should always have one of the following sizes: 1, 2, 4, 8, 16, 32, 64 128, 256, 512, 1024, 2048, 4096. These sizes make things easier on the graphics hardware.
+
+1. Choose the bucket fill tool and choose black as the color. Dump this blackness all over your image.
+
+1. We're going to make a white vertical and horizontal line on the image. The locations of these don't matter. Just that they are perfectly straight. Change your tool to the pencil, and select white as the color. Click anywhere above the image just to pick a location. then while holding down **SHIFT** _and_ **CTRL** click below the image. This should draw a perfectly straight white line over the image.
+
+1. Do the same as above, but clicking to the left of the image, then SHIFT-CTRL-CLICK to the right of the image to generate a horizontal line.
+
+1. In the **File** menu select **Export As** and type _TerrainGrid.png_ as the file name. Select where you're projects **Assets - Terrain** folder is and press the **Export** button.
+
+# Apply the texture to our terrain
+
+1. Back in Unity select your Terrain object in the Hierarcy. In the *Inspector* under the Terrain Paintbrush tool select **Paint Texture**
+
+1. Just below that, click the **Edit Terrain Layers** button and select **Create Layer** and choose your new _TerrainGrid.png_ image. This will create a new asset in the project called "NewLayer". Rename this to "TerrainGridLayer".
+
+1. With this layer asset selected change the **Tiling Settings - Size ** X, and Y values both to 10. This means that our texture is meant to cover a 10m square area on the terrain.
+
+1. Play with the **Smoothness** value to get an effect you like. Lower values are dull like paper, and higher values are shiny like plastic. I'm leaving mine in the middle. and it now looks like this:
+
+   ![Mountains](Images/02_Mountains5.jpg)
+
