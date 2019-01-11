@@ -22,4 +22,4 @@ In this step we'll set-up our our sky and ground for the play area.
 
 At this point your scene view should look something like this:
 
-![Skybox](../Images/00_Skybox.jpg)
+![Skybox](Images/00_Skybox.jpg)
