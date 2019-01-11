@@ -1,3 +1,13 @@
+# Hardware
+**You will need your own laptop. Please bring one.** For anyone who has a genuine financial difficulty, speak to us and we can provide a laptop for you to use at the sessions. But note that you will be working in a more limited way. You won't be able to personalize your project or do the required homework.
+
+Laptop requirements:
+* x86/x64 Processor (atom processors won't cut it)
+* Recent Windows or Apple OS
+* 8GB RAM. More is better.
+* 10GB Free disk space
+
+# Software
 To avoid comparability problems, please have the exact versions of the following software installed on your laptop:
 
 * [Unity 2018.3.1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=59303&os=Win) Only the first checkbox needs to be selected for this tutorial as seen here
