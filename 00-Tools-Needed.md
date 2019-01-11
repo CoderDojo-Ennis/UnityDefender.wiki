@@ -26,3 +26,23 @@ To avoid comparability problems, please have the exact versions of the following
 * [Audacity](https://www.audacityteam.org/download/) for audio editing
 
 * [Fork](https://git-fork.com/windows) GIT client for keeping track of changes
+
+# Source Code
+
+1. Open up the **Fork** program and select **File - Clone**
+
+2. For the **Repository Url** paste in this value: `https://github.com/CoderDojo-Ennis/UnityDefender.git`
+
+   For **Parent Folder** select the location on your computer where you like to keep things. This could be your documents folder.
+
+   for **Name** enter _UnityDefender_
+
+   Press the **Clone** button. This will download the template for the project onto your computer.
+
+1. In the left panel right click on **Branches - Master** and select **Create New Branch**. This is where you own work is going to go. Type in your own name as the **Branch Name**, select the **Check Out After Create**  button and press the **Create** button.
+
+1. Start up Unity, select **Open** and select the folder that you chose to clone to above
+
+1. In the **Project** window inside the **Assets - Scenes** folder, double-click on GameScene to open that scene.
+
+We're now ready to start building your own version of this amazing game!
