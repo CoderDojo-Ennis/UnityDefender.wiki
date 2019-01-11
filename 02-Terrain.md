@@ -41,9 +41,9 @@ We want to fill the area inside our walls with a terrain now.
 
 1. Select the Terrain object an in the **Inspector** window there are **Terrain** tools we're going to use.
 
-1. Select the Paintbrush icon and in the select box beneath it choose **Create Neighbor Terrains**. We'll use this to completely fill in the area between the walls. Click just the 3 quadrants that don't yet have a terrain in them.
+1. You can see that the terrain is too small to fill our area. Click the **Gear** icon in the Terrain editor. Scroll down to the **Mesh Resolution (On Terrain)** options and change the **Terrain Width** and **Terrain Height** values from 500 to 1000.
 
-1. Clean up: In the Assets folder, new Terrain data object have been created by our above actions. Drag these into the **Assets - Terrain** folder just to keep things organized
+1. Clean up: In the Assets folder, a new Terrain data object have been created by our above actions. Drag this into the **Assets - Terrain** folder just to keep things organized
 
 # Move the Camera
 1. Leave the prefab editor, and in the Hierarchy select the _Main Camera_.
