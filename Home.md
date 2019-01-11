@@ -11,4 +11,4 @@ So you have an idea of roughly what style we'll be working with, this is how we 
 
 ## Let's Begin
 Use this wiki's page index to view the next steps. 
-These will be presented in order. Start out with the page **00 Tools Needed**.
+These will be presented in order and new instructions will appear each week. Start out with the page **00 Tools Needed**.
