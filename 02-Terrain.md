@@ -16,7 +16,7 @@ We want a limited play area that is a 1km square. The player will be limited to 
 
 1. Drag the _BoundaryWall_ into the **Assets - Terrain** folder to make this be a sub-prefab.
 
-1. Double-click the BoudaryWall prefab to set the common properties for all of the walls. Set the Scale X value to 1000. this is because our playfield is 1km long.  Set the Scale Y value to 200. This will be a guide to how high the player is allowed to fly (100m above sea level, and 100m below). You can leave the Scale Z value as 1.
+1. Double-click the BoudaryWall prefab to set the common properties for all of the walls. Set the Scale X value to 1000. this is because our playfield is 1km long.  Set the **Position Y** to 100 and **Scale Y** value to 200. This will be a guide to how high the player is allowed to fly (from 0 to 200m above sea level). You can leave the Scale Z value as 1.
 
 1. Double-click on the _Land_ prefab again. This should now contain our resized border wall.
 
@@ -41,7 +41,7 @@ We want to fill the area inside our walls with a terrain now.
 
 1. Select the Terrain object an in the **Inspector** window there are **Terrain** tools we're going to use.
 
-1. You can see that the terrain is too small to fill our area. Click the **Gear** icon in the Terrain editor. Scroll down to the **Mesh Resolution (On Terrain)** options and change the **Terrain Width** and **Terrain Height** values from 500 to 1000.
+1. You can see that the terrain is too small to fill our area. Click the **Gear** icon in the Terrain editor. Scroll down to the **Mesh Resolution (On Terrain)** options and change the **Terrain Width** and **Terrain Length** values from 500 to 1000.
 
 1. Clean up: In the Assets folder, a new Terrain data object have been created by our above actions. Drag this into the **Assets - Terrain** folder just to keep things organized
 
