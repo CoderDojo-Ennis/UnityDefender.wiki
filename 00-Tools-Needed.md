@@ -2,7 +2,7 @@
 **You will need your own laptop. Please bring one.** For anyone who has a genuine financial difficulty, speak to us and we can provide a laptop for you to use at the sessions. But note that you will be working in a more limited way. You won't be able to personalize your project or do the required homework.
 
 Laptop requirements:
-* x86/x64 Processor (atom processors won't cut it)
+* x64 Processor (atom processors won't cut it)
 * Recent Windows or Apple OS
 * 8GB RAM. More is better.
 * 10GB Free disk space
