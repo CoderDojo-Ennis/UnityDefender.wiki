@@ -1,6 +1,6 @@
 In this step we'll create the world boundaries and a stylized mountainous terrain.
 
-We want a limited play area that is a 1km square. The player will be limited to going 100m high. We will create boundary objects as a guide and then use mountains as a better looking boundary.
+We want a limited play area that is a 1km square. The player will be limited to going 200m high. We will create boundary objects as a guide and then use mountains as a better looking boundary.
 
 # Prepare our Land prefab
 
@@ -16,7 +16,7 @@ We want a limited play area that is a 1km square. The player will be limited to 
 
 1. Drag the _BoundaryWall_ into the **Assets - Terrain** folder to make this be a sub-prefab.
 
-1. Double-click the BoudaryWall prefab to set the common properties for all of the walls. Set the Scale X value to 1000. this is because our playfield is 1km long.  Set the **Position Y** to 100 and **Scale Y** value to 200. This will be a guide to how high the player is allowed to fly (from 0 to 200m above sea level). You can leave the Scale Z value as 1.
+1. Double-click the BoudaryWall prefab to set the common properties for all of the walls. Set the Scale X value to 1000. this is because our playfield is 1km long.  Set the **Position Y** (it's center point) to 100 and **Scale Y** value to 200. This will be a guide to how high the player is allowed to fly (from 0 to 200m above sea level). Leave the Scale Z value as 1.
 
 1. Double-click on the _Land_ prefab again. This should now contain our resized border wall.
 
