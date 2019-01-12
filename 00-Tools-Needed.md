@@ -6,6 +6,7 @@ Laptop requirements:
 * Recent Windows or Apple OS
 * 8GB RAM. More is better.
 * 10GB Free disk space
+* Mouse with 3 buttons (pressable scroll wheel counts as a button)
 
 # Software
 To avoid comparability problems, please have the exact versions of the following software installed on your laptop:
