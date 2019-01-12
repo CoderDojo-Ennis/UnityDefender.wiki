@@ -2,11 +2,13 @@
 **You will need your own laptop. Please bring one.** For anyone who has a genuine financial difficulty, speak to us and we can provide a laptop for you to use at the sessions. But note that you will be working in a more limited way. You won't be able to personalize your project or do the required homework.
 
 Laptop requirements:
-* x64 Processor (atom processors won't cut it)
+* x64 Processor. Recommended Intel Core i5 or better. i3 will struggle, and atom processors just won't cut it.
 * Recent Windows or Apple OS
 * 8GB RAM. More is better.
 * 10GB Free disk space
 * Mouse with 3 buttons (pressable scroll wheel counts as a button)
+
+[Search Amazon for Laptops with above specs](https://www.amazon.co.uk/gp/search?ie=UTF8&tag=geekymonkey-21&linkCode=ur2&linkId=12deb08112ef8f75611413dbaaae5448&camp=1634&creative=6738&index=computers&keywords=laptop,intel%20i5,ssd,8gb)
 
 # Software
 To avoid comparability problems, please have the exact versions of the following software installed on your laptop:
