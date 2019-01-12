@@ -23,7 +23,7 @@ To avoid comparability problems, please have the exact versions of the following
   
   ![Visual Studio Install](Images/VisualStudioInstall.png)
 
-* [Gimp](https://www.gimp.org/downloads/) (download directly) for 2D graphics editing
+* [Gimp](https://download.gimp.org/mirror/pub/gimp/v2.10/windows/gimp-2.10.8-setup-2.exe) for 2D graphics editing
 
 * [Blender 2.8](https://www.blender.org/2-8/) for 3D modelling
 
