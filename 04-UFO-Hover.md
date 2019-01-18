@@ -1,5 +1,7 @@
 In this step we'll create a UFO prefab that contains our model and give it some animation.
 
+![Hover & Spin](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/03_UfoSpin.gif)
+
 ## Create A UFO Prefab
 
 1. In the Assets folder create a _Prefabs_ folder
