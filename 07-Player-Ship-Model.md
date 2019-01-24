@@ -36,7 +36,7 @@ The ship is way too big compared to the UFO.
 
 1. Drag the **Specular** (shinyness) map onto the texture's **Metallic** map box, and set the Smoothness to about 0.5.
 
-Here's a comparison of how it looked originally, and with our upgraded texture maps:
+Here's a comparison of how it looked originally, and with our upgraded textures:
 
 ![Ship Before](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/07_ShipBefore.gif)
 ![Ship After](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/07_Ship_After.gif)
