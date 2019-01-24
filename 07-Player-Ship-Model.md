@@ -8,7 +8,7 @@ If you look in **Assets/Models/ShipA** and drag the _shipA_OBJ_ model into your 
 
 It looks really flat and dull compared to the other elements. Let's fix it!
 
-## Challenge
+## Challenge!
 
 See if you can remember what was needed to get the UFO model looking good. Try it yourself, then go thru the steps below to see if you forgot anything.
 
@@ -20,12 +20,12 @@ The ship is way too big compared to the UFO.
 
 2. Re-adjust your ship's position or camera position so that you're getting a good look at the ship in the game window.
 
+## Texture
+
 
 -----
 
 
-
-## Texture
 
 At least we're seeing different shaded of color. The dome is green and the body is grey with some lines on it. This color is coming from the **Diffuse** map, or what Unity refers to as the **Albedo** map.
 
