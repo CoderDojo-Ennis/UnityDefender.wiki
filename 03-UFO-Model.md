@@ -36,7 +36,7 @@ It just looks flat. :(
 
 ## Texture
 
-At least we're seeing different shaded of color. The dome is green and the body is grey with some lines on it. This color is coming from the **Diffuse** map, or what Unity refers to as the **Albedo** map.
+At least we're seeing different shades of color. The dome is green and the body is grey with some lines on it. This color is coming from the **Diffuse** map, or what Unity refers to as the **Albedo** map.
 
 If you expand the Ufo model by clicking on the triangle on it's right side you'll see the model contains 4 meshes and two materials.
 
