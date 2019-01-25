@@ -30,4 +30,6 @@ The prefab contains all of the elements we need for now: a ship model, and a cam
 
 1. Position the camera so that it's behind and a bit higher than the ship. It should end up looking like below. With the ship at the bottom of the screen, and not taking up too much space.
 
-![Top View](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/08_CameraPosition.png)
+   ![Top View](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/08_CameraPosition.png)
+
+1. Exit the prefab editor and in your **Hierarchy** change the _Player_ game object's position to be in the center of your world. This should be: X=500, Y=150, Z=500
