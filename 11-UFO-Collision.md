@@ -10,10 +10,12 @@ While we're on the topic of colliders, let's do the same thing for the UFO prefa
 
 1. In **Constraints** check **Freeze Rotation** for _X_ and _Z_. This will keep our UFO level with the ground even after an impact.
 
-## Collider
+## Colliders
 
 1. Add a **Sphere Collider** and position this to line up with the dome/cockpit.
 
 1. Add a **Mesh Collider**. This is going the be the collider for the main body of the UFO.
 
 1. On the Mesh Collider check **Convex** and for the **Mesh** value select _UFO_body_.
+
+![UFO Colliders](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/11_UfoColliders.png)
