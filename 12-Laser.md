@@ -105,9 +105,25 @@ We want lasers to emit from the player ship's gun. In order to do this, we need 
 
    ![Gun Placement](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/12_GunPlacement.png)  
 
+1. Add a Script component to the gun and name it _PlayerShoot_
 
+1. In that script add a variable so we can wire up which prefab to use for lasers
 
+   ```cs
+   public GameObject LaserPrefab;
+   ```
 
+1. In the **Update()** function, when the _Space_ button is pressed, create a new laser.
+
+   ```cs
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            // Create a new laser at the position and rotation of the gun
+            Instantiate(LaserPrefab, transform.position, transform.rotation);
+        }   
+   ```
+
+1. Save the script, then back in the Unity editor select the correct _Laser_ prefab.
 
 ## Laser Sound
 
@@ -115,3 +131,32 @@ Your Asset/Sounds/Weapons already has some sounds for you to choose from. But if
 
 [Laser Sound](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Assets/Sounds/DefenderLaser.ogg)
 
+If we wanted the sound to play for each laser blast completely, we could attach an audio source to the _Laser_ prefab and set this to **Play On Awake**. But for mine, I want to be true to the arcade version and have one laser sound disappear when a second one starts. So I'll be adding the Audio Source to the gun.
+
+1. In the _Player_ prefab drill down to the _Gun_ object and add an **Audio Source** component.
+
+1. For the **Audio Clip** select the shooting sound you want from your Assets
+
+1. Make sure **Play On Awake** is _Not Checked_
+
+1. Set the **Spatial Blend** to 3D (1)
+
+1. Set the **Volume Rolloff** to _Linear Rolloff
+
+1. In the _PlayerShoot_ script, add a new variable for the audio source
+
+   ```cs
+   public AudioSource LaserSound;
+   ```
+
+1. Add code to the **Start()** function to get that component
+
+   ```cs
+       LaserSound = GetComponent<AudioSource>();  
+   ```
+
+1. Add code to the **Update()** function so when you instantiate a laser prefab, you also play the sound.
+
+   ```cs
+       LaserSound.Play();
+   ```
