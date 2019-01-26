@@ -68,13 +68,5 @@ Our flight movement is only going to consist of a constant movement in the **For
     Vector3 forward = this.transform.forward * ForwardSpeed * Time.deltaTime;
     ```
 
-    ```cs
-    ```
-
-    ```cs
-    ```
-
-    ```cs
-    ```
-
+ 
 
