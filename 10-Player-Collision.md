@@ -26,9 +26,9 @@ We need to add some 3D shapes that define how our ship looks to the physics simu
 
 1. Create two more capsule colliders and align these with the engines at the ends of the wings. It should now look like this
 
-   ![Colliders Top](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/10_CollidersTop.png)
+   ![Colliders Top](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/10_CollidersTop2.png)
 
 1. Adjust your view to be from the right, with no perspective, and move the smaller engine colliders into position
 
-   ![Colliders Right](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/10_CollidersRight.png)
+   ![Colliders Right](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/10_CollidersRight2.png)
 
