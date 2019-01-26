@@ -72,7 +72,7 @@ When a laser is created, it should quickly fade away. We'll do this with a scrip
 1. Add a public float variable for the number of seconds the laser will stay on screen, and a variable to keep track of how old the laser is.
 
    ```cs
-   public float LifeSpan = 0.2f;
+   public float LifeSpan = 0.3f;
    private float Age = 0;
    ```
 
