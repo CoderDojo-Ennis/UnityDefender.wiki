@@ -1,4 +1,3 @@
-* Ship colliders
 * UFO colliders
 * Laser
 * Sounds
