@@ -19,3 +19,5 @@ While we're on the topic of colliders, let's do the same thing for the UFO prefa
 1. On the Mesh Collider check **Convex** and for the **Mesh** value select _UFO_body_.
 
 ![UFO Colliders](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/11_UfoColliders.png)
+
+If you play the game now, the player ship should bounce off of the UFOs rather than just pass through them. We'll worry about dealing with the collisions in a later step.
