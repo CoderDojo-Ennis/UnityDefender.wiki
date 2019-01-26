@@ -1,5 +1,6 @@
-* UFO colliders
 * Laser
+* Ship Death
+* UFO Death
 * Sounds
 * Boundaries
 * Humans
