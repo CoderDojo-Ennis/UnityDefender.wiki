@@ -65,8 +65,24 @@ Our flight movement is only going to consist of a constant movement in the **For
    Next we create a local variable that calculates how much forward movement we want to do in this update. So this is the transform's **Forward** vector (the direction our ship is facing) multiplied by the forward speed, and then multiplied by the amount of time that has passed since the last update.
 
     ```cs
-    Vector3 forward = this.transform.forward * ForwardSpeed * Time.deltaTime;
+        // Calculate how much forward to move this frame
+        Vector3 forward = this.transform.forward * ForwardSpeed * Time.deltaTime;
     ```
 
- 
+    Now use the input values to adjust how much _Up_ and _Right_ the player wants to move.
 
+    ```cs
+        // Calulate how much up and to the right to move this frame
+        Vector3 pitch = this.transform.up * input.y * PitchSpeed * Time.deltaTime;
+        Vector3 yaw = this.transform.right * input.x * YawSpeed * Time.deltaTime;
+
+        // The total movement is just adding these vectors
+        Vector3 direction = forward + pitch + yaw;
+
+        // Convert this to a rotation and rotate our ship
+        this.transform.rotation = Quaternion.LookRotation(direction);
+
+        // Move the ship forward in it's new direction
+        this.transform.Translate(Vector3.forward * ForwardSpeed * Time.deltaTime);
+    ```
+  
