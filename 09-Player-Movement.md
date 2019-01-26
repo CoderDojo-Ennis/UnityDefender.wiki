@@ -85,4 +85,24 @@ Our flight movement is only going to consist of a constant movement in the **For
         // Move the ship forward in it's new direction
         this.transform.Translate(Vector3.forward * ForwardSpeed * Time.deltaTime);
     ```
+
+If we play it now, the ship will move forward, pitch up and down, and yaw around. It's playable, but the movement doesn't seem realistic from how you might imagine an airplane flying. The thing missing is **Roll**.
   
+## Roll
+
+If we apply roll to our player object, it's going to look strange because the camera is also going to roll. We just want the ship model to roll a bit. This is one reason we have the model as a child of the player object, so we can adjust the model's visible transform independently from the player's logical transform.
+
+1. In the _Player_ prefab's _shipA_OBJ_ child item add a new script called _PlayerRoll_
+
+1. This will need a value for how much to roll. Make this a public float called _RollAmount_
+
+    ```cs
+        public float RollAmount = 30;
+    ```
+
+1. In the **Update()** function use the horizontal input to calculate how much the model should roll. Use this to generate a new rotation vector for the model.
+
+    ```cs
+        float roll = Input.GetAxis("Horizontal") * RollAmount;
+        transform.localEulerAngles = new Vector3(0, 180, roll);
+    ```
