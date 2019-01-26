@@ -15,3 +15,5 @@ We need to add some 3D shapes that define how our ship looks to the physics simu
 1. With the _Player_ prefab selected, add a new **Capsule Collider** component for the body of the ship.
 
 1. It's going to be easier to see what we're doing if we change the **Scene** view to **Wireframe** mode.
+
+![Wireframe](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/10_SceneWireframe.png)
