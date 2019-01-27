@@ -124,3 +124,9 @@ Oops. We can destroy the mothership in one shot. This is because it's a variant 
 ## Explosion Sound
 
 Our _UfoChunks_ prefab needs an **Audio Source** with an explosion sound in it. Choose from one of the included sounds, or add your own.
+
+1. Select the clip you want
+
+1. Change the **Spatial Blend** to _3D_
+
+1. Change the **Volume Rolloff** to _Linear_
