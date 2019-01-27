@@ -1,9 +1,9 @@
-* Laser
 * Ship Death
 * UFO Death
-* Sounds
+* Sounds: Engines, UFO, Abduction, Mutation
 * Boundaries
 * Humans
-* Mothership
 * UFO UI
 * Abduction Beam
+* Afterburner
+* Music
