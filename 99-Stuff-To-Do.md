@@ -4,6 +4,8 @@
 * Boundaries
 * Humans
 * UFO UI
+* UFO Scanner
 * Abduction Beam
 * Afterburner
+* Radar / Map
 * Music
