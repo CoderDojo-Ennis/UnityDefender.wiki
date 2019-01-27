@@ -150,7 +150,7 @@ If we wanted the sound to play for each laser blast completely, we could attach 
 1. In the _PlayerShoot_ script, add a new variable for the audio source
 
    ```cs
-   public AudioSource LaserSound;
+   private AudioSource LaserSound;
    ```
 
 1. Add code to the **Start()** function to get that component
