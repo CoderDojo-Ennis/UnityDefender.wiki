@@ -39,3 +39,8 @@ Just before we fire a laser, we'll do a **Raycast** operation. This sends out an
 That's better:
 
 ![Laser Length](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/13_LaserLength.jpg)
+
+## Particles
+
+If we hit a UFO it will eventually explode. But I think no matter what we hit (ground, mothership shield, etc.), we should have a particle effect at the point of impact. We'll need a new prefab for that.
+
