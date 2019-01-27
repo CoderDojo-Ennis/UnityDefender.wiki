@@ -139,7 +139,7 @@ If we wanted the sound to play for each laser blast completely, we could attach 
 
 1. In the _Player_ prefab drill down to the _Gun_ object and add an **Audio Source** component.
 
-1. For the **Audio Clip** select the shooting sound you want from your Assets
+1. For the **Audio Clip** select the shooting sound you want from your Assets. I'm going to choose the _LaserFire01_ sound
 
 1. Make sure **Play On Awake** is _Not Checked_
 
