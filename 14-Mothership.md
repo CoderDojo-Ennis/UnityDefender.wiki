@@ -1,4 +1,4 @@
-
+![Mothership](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/14_Mothership.jpg)
 
 Once the humans have been abducted, the UFOs will return them to the mothership. This should be a giant ship ominously hovering above the game area.  It'll be a **Variant** of the _UFO_, but with some differences.
 
