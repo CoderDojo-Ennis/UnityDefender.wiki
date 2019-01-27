@@ -12,6 +12,8 @@ Once the humans have been abducted, the UFOs will return them to the mothership.
 
 1. Change the Spin Speed to 3. Moving slower helps with the effect that it's HUGE.
 
+1. To prevent the shadow of the mothership completely blacking out the playfield, expand the _UFO_Body_ mesh and in the **Mesh Renderer** settings change **Cast Shadows** to _Off_. Do the same for the _UFO_cockpit_ mesh.
+
 1. Exit the prefab editor and back in the Scene view, drag a _Mothership_ prefab onto your scene.
 
 1. Set it's position to be at the center of the playfield, and 300m high.  So **Postion** is X=500, Y=300, Z=500 
