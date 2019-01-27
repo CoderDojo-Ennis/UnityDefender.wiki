@@ -12,3 +12,75 @@ When a UFO is shot, we will hide it's current meshes and replace them with separ
 
    ![Shaded](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/15_ShadedView.jpg)
 
+1. In the Hierchy/Scene Collection window select the _UFO_cockpit_ mesh. We're going to start breaking this up.
+
+1. With the mouse in the 3D area press _TAB_ to enter edit mode. If the faces are selected they'll be yellow. We want to un-select them so press _ALT + A_.
+
+1. Press **C** for the Circle Select tool and drag over the mesh to select about a third of the faces. Once you're happy press ENTER or Right-Click to finish the selection.
+
+1. Press **P** for the Separate tool and choose **Selection**. This will move these faces to a separate mesh.
+
+1. Repeat the above for as many pieces as you want for the cockpit. I'm breaking mine into 3 pieces.
+
+1. Press **TAB** to exit edit mode for the cockpit mesh, and repeat the above process for the _UFO_body_ mesh. Don't forget to select the faces on the bottom as well. You can select both sides at once if you turn on the **Show Whole Scene Transparent** view option.
+
+1. In the Hierarchy view toggle the visibility so you only see one mesh at a time. For each one, decide if any faces should be deleted. Some of the bits could have been vaporized in the explosion.
+
+1. Delete the Camera and the Light from the Scene Collection / Hierarchy
+
+1. Choose **File - Export - FBX**. FBX is the most common format for games. Browse to your **Assets/Models/Ufo** folder and name the file _UfoChunks.fbx_.  Press the **Export FBX** button in the top right to finish.
+
+1. Back in Unity find the UfoChunks model and in the Inspector change the **Scale Factor** to _1/6_ to be consistent with the unbroken UFO model.
+
+1. In the import settings swtich to the Materials tab and we'll assign our upgraded materials to this model. For **UFO_texture** choose _UFO_Glass_ and for **UFO_texture2** choose _UFO_Texture_
+
+## Chunks Prefab
+
+1. Drag the _UfoChunks_ model from your Assets folder into the Hierarchy. Then drag it from there into your **Assets/Prefabs** folder and when asked, choose **Original Prefab**.
+
+1. Open the prefab editor for this new prefab.
+
+1. For each of the meshes inside, add a **Rigidbody** component (with default settings, we _do_ want gravity to affect these). Set the **Mass** to .001 for these so they don't end up pushing other things around.
+
+1. For each of the meshes inside add a **Box Collider** component. We don't need to be too fussy with these colliders
+
+## Fly Apart
+
+1. On the _UfoChunks_ prefab object add a new **Empty** called _ExplosionPosition_ and move this to the center of the UFO
+
+1. On the _UfoChunks_ prefab object add a new script called _UfoExplode_
+
+1. Add a pubic GameObject variable for the _ExplosionPosition_. Save the script, and assign this in the Unity editor to the position you created above.
+
+1. In the **Start()** function add code to apply an explosive force separately to each of the chunks from our explosion position
+
+   ```cs
+        foreach(var chunk in GetComponentsInChildren<Rigidbody>())
+        {
+            chunk.AddExplosionForce(1, ExplosionPosition.transform.position, 0.1f);
+        }
+   ```
+
+## Particle System
+
+1. On the _UfoChunks_ prefab object add a **Particle System** component.
+
+1. Set the **Shape** to _Sphere_ and move the position y of the shape up to 4 so that it's in the center of the UFO.
+
+1. In the **Renderer** settings change the material to _Default-Particle_
+
+1. Set the following values on your particle system:
+   Duration = 0.2
+   Looping = off
+   Start Lifetime = 1
+   Start Speed = 20
+   Stop Action = Destroy
+
+   Emission - Rate Over Time = 1000
+   Shape - Radius = 0.001
+   Shape - Radius Thickness = 0
+   Color Over Lifetime = Gradient going from orange to red to grey
+   Size Over Lifetime = Ramp down
+
+When the particle system finishes, it will delete the entire _UfoChunks_ prefab for us. So nothing more to clean up.
+
