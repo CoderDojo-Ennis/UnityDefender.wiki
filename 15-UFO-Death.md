@@ -84,3 +84,43 @@ When a UFO is shot, we will hide it's current meshes and replace them with separ
 
 When the particle system finishes, it will delete the entire _UfoChunks_ prefab for us. So nothing more to clean up.
 
+## Die UFO!
+
+1. Open the _UFO_ prefab add add a new script component called _Die_
+
+1. Open this script and add a new public GameObject variable named ChunksPrefab
+
+1. Save the script and in the Unity editor set this to our _UfoChunks_ prefab
+
+1. Add a function to the script that when called will delete this game object, and create the chunks prefab in its place
+
+   ```cs
+    public void DieNow()
+    {
+        Destroy(gameObject);
+        Instantiate(ChunksPrefab, this.transform.position, this.transform.rotation);
+    }
+   ```
+
+1. Open the _Player_ prefab's _Gun_ component's _PlayerShoot_ script.
+
+1. Inside the **if(hitSomething) { }** code block add code to make the thing we hit die **IF** it has a Die script attached to it.
+
+   ```cs
+        // Does the thing we hit have a Die script?
+        var dieScript = hitInfo.transform.GetComponent<Die>();
+        if (dieScript != null)
+        {
+            dieScript.DieNow();
+        }
+   ```
+
+## Too Much Power!
+
+Oops. We can destroy the mothership in one shot. This is because it's a variant of a UFO which now has a Die script.
+
+1. Open the _Mothership_ prefab and remove the _Die (Script)_ component (disabling the checkbox isn't good enough)
+
+## Explosion Sound
+
+Our _UfoChunks_ prefab needs an **Audio Source** with an explosion sound in it. Choose from one of the included sounds, or add your own.
