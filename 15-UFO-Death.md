@@ -1,5 +1,7 @@
 When a UFO is shot, we will hide it's current meshes and replace them with separate UFO chunks that will be shot off in different directions. We'll also add a particle effect for the explosion.
 
+![Ufo Death](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/15_UfoDeath.gif)
+
 ## UFO Chunks
 
 1. Start up Blender and delete the cube that it shows by default.
