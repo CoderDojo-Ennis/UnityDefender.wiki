@@ -10,9 +10,13 @@ The laser effect was really cool on the original Defender arcade game. So I want
 
 1. Change the **Scale - Z** of this object to 100. The scale z is going to be the length of the laser. We'll later change this in code to make it extend exactly long enough to hit things it's pointed at.
 
-1. Add a **Cylinder** game object to the prefab.
+1. Add a **Cylinder** game object to the prefab. Note that the cylinder mesh has a diameter of 1m and a height of 2m.
 
-1. Set the cylinder's position to X=0, Y=0, Z=1. This will mean that the cylinder will have one end at the base of the prefab. When we stretch the prefab, the laser will only stretch in one direction.
+   ![Cylinder Size](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/12_CylinderSize.png)
+
+1. Since we want to change the height later depending on how far the laser should go, it will make things easier on us if we set **Scale - Y** to 0.5
+
+1. Set the cylinder's position to X=0, Y=0, Z=0.5. This will mean that the cylinder will have one end at the base of the prefab. When we stretch the prefab, the laser will only stretch in one direction.
 
 1. Set the cylinder's **Rotation X** to _90_ so that it's facing in the Z direction
 
