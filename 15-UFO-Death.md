@@ -14,17 +14,23 @@ When a UFO is shot, we will hide it's current meshes and replace them with separ
 
    ![Shaded](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/15_ShadedView.jpg)
 
+1. 3 Buttons to the left of that one turn on the X-Ray mode. It says "Show whole scene transparent" when you hover over it. This will allow us to select both sides of the UFO at once.
+
+1. In the **Shading** menu to the right of these buttons, check the option for **Backface Culling**. This will make Blender look the same as Unity, where you can't see the back-sides of the faces. This is usually  good thing, but once we start breaking up the ship, we'll be able to see the inside of it, and if we don't create inside faces, then the UFO will just become transparent when you look inside.
+
 1. In the Hierchy/Scene Collection window select the _UFO_cockpit_ mesh. We're going to start breaking this up.
 
-1. With the mouse in the 3D area press _TAB_ to enter edit mode. If the faces are selected they'll be yellow. We want to un-select them so press _ALT + A_.
+1. With the mouse in the 3D area press _TAB_ to enter edit mode. If the faces are selected they'll be yellow. 
 
-1. Press **C** for the Circle Select tool and drag over the mesh to select about a third of the faces. Once you're happy press ENTER or Right-Click to finish the selection.
+1. We want all of the faces selected to press _A_. Then press _SHIFT + D_ and then _ENTER_ to duplicate all of these faces. Press _SPACE_ and type in _Flip Normals_ to find that command, and then press _ENTER_. This will give us inside faces that are facing the opposite direction.
+
+1. We want to un-select them so press _ALT + A_. Press **C** for the Circle Select tool and drag over the mesh to select about a third of the faces. Once you're happy press ENTER or Right-Click to finish the selection.
 
 1. Press **P** for the Separate tool and choose **Selection**. This will move these faces to a separate mesh.
 
 1. Repeat the above for as many pieces as you want for the cockpit. I'm breaking mine into 3 pieces.
 
-1. Press **TAB** to exit edit mode for the cockpit mesh, and repeat the above process for the _UFO_body_ mesh. Don't forget to select the faces on the bottom as well. You can select both sides at once if you turn on the **Show Whole Scene Transparent** view option.
+1. Press **TAB** to exit edit mode for the cockpit mesh, and repeat the above process for the _UFO_body_ mesh. 
 
 1. In the Hierarchy view toggle the visibility so you only see one mesh at a time. For each one, decide if any faces should be deleted. Some of the bits could have been vaporized in the explosion.
 
