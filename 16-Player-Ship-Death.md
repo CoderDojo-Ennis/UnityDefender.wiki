@@ -1,0 +1,1 @@
+The game looks really cool, but it's not **FUN**. That's because there's no danger. Let's make it possible for the player's ship to be destroyed.
