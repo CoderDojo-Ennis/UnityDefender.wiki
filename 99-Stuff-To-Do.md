@@ -1,4 +1,3 @@
-* Selective Player Collisions
 * Boundaries
 * Humans
 * UFO UI
