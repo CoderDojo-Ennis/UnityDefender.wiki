@@ -34,6 +34,8 @@ We'll make another 3D model of the player's ship broken up into pieces the same 
 
 1. Select all of the meshes inside the model (but not the model itself), and do **Add Component - Rigidbody** and **Add Component - Box Collider**.
 
+1. On the _PlayerChunks_ object add a **UFO Explode** script. This will also work for the player. It just needs a position. You can select the ShipAChunks mesh as the position. Set the **Explosion Force** to _40_ and the **Explosion Radius** to _1_
+
 ## Explosion Particles & Sound
 
 We already have these things on the UFO prefab, so we'll just copy them and make some adjustments.
