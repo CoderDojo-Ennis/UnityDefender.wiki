@@ -82,3 +82,37 @@ The player now has a way to die (be replaced by a PlayerChunks object), we now w
    ```
 
 Play it now, and feel the danger! oooohhhhh....
+
+## Too Wimpy
+
+We don't want the player to die for EVERY collision. Some things shouldn't damage it such as humans and destroyed UFO chunks. For this, we'll tag the things that we want to cause damage.
+
+1. Open the UFO prefab and at the top of the **Inspector** drop down the **Tag** option and choose **Add Tag**
+
+1. In the *Tags* list press the + button and for **Tag Name** type in _Enemy_.
+
+1. While we're here, create another tag for **Terrain**
+
+1. Select the _UFO_ prefab again to get out of the tag editor.
+
+1. Now select the _Enemy_ tag for the _UFO_ prefab.
+
+1. Open the _Assets/Terrain/Land_ prefab and select the _Terrain_ object inside it because this is what has the collider. Set the tag of this to _Terrain_
+
+1. In the _PlayerCollision_ script, we'll now check the tag of what the player collided with. Change the collision check function
+
+   ```cs
+    private void OnCollisionEnter(Collision collision)
+    {
+        switch(collision.gameObject.tag)
+        {
+            case "Enemy":
+            case "Terrain":
+                GetComponent<Die>().DieNow();
+                break;
+            default:
+                Debug.Log("Ship collision with: " + collision.gameObject.name);
+                break;
+        }
+    }
+   ```
