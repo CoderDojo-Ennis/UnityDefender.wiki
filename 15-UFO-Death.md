@@ -60,12 +60,19 @@ When a UFO is shot, we will hide it's current meshes and replace them with separ
 
 1. Add a pubic GameObject variable for the _ExplosionPosition_. Save the script, and assign this in the Unity editor to the position you created above.
 
+1. Add these other fields to the _UfoExplode_ script:
+
+   ```cs
+    public float ExplosionForce = 1f;
+    public float ExplisionRadius = 0.1f;
+   ```
+
 1. In the **Start()** function add code to apply an explosive force separately to each of the chunks from our explosion position
 
    ```cs
         foreach(var chunk in GetComponentsInChildren<Rigidbody>())
         {
-            chunk.AddExplosionForce(1, ExplosionPosition.transform.position, 0.1f);
+            chunk.AddExplosionForce(ExplosionForce, ExplosionPosition.transform.position, ExplisionRadius);
         }
    ```
 
