@@ -24,3 +24,14 @@ We'll make another 3D model of the player's ship broken up into pieces the same 
 
 ## Ship Chunks Prefab
 
+1. Create a new **Empty** in your Hierarchy and name it _PlayerChunks_. Drag this into your **Prefabs** folder, and delete it from the Hierarchy.
+
+1. Open the new prefab and reset its **Transform**
+
+1. Drag in a **ShipAChunks** model, and set the **Rotation - Y** to 180 to be consistent with the player ship model
+
+1. Select all of the meshes inside the model (but not the model itself), and do **Add Component - Rigidbody** and **Add Component - Box Collider**.
+
+## Explosion Particles & Sound
+
+We already have these things on the UFO prefab, so we'll just copy them and make some adjustments.
