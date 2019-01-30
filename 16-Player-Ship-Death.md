@@ -48,3 +48,29 @@ We already have these things on the UFO prefab, so we'll just copy them and make
 
 1. Up in the general particle system settings change **Start Lifetime** to 4 so this will be a longer explosion in time so it's more dramatic.
 
+1. Change the **Stop Action** to _None_, since if we destroy this, the screen is going to just go black.
+
+## Replace the player
+
+When the player dies, we need to replace the Player object in the scene with the PlayerChunks object. Since the Player is what has the camera, we're going to need another camera in PlayerChunks to take over giving us something to see.
+
+1. Open the _Player_ prefab and find the _Main Camera_. Rename this to _PlayerCamera_
+
+1. Drag this into the Prefabs folder
+
+1. Open the _PlayerChunks_ prefab and drag a _PlayerCamera_ into it.
+
+1. Open the _Player_ prefab and add a _Die_ script component. Set the **Chunks Prefab** to _PlayerChunks_
+
+1. Create a new **Script** component called _PlayerCollision_
+
+1. Delete the **Start()** and **Update()** functions. And add a function that handles collision events so that if the collides with anything, the player dies. We can change this to be more selective later.
+
+   ```cs
+    private void OnCollisionEnter(Collision collision)
+    {
+        GetComponent<Die>().DieNow();
+    }
+   ```
+
+Play it now, and feel the danger! oooohhhhh....
