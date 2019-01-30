@@ -35,3 +35,16 @@ We'll make another 3D model of the player's ship broken up into pieces the same 
 ## Explosion Particles & Sound
 
 We already have these things on the UFO prefab, so we'll just copy them and make some adjustments.
+
+1. Open the _UfoChunks_ prefab and in the **Inspector** scroll down to the **Audio Source**. Click on the gear icon on the top right of this component and select **Copy Component**
+
+1. Open the _PlayerChunks_ prefab and in the **Inspector** in the **Transform** component click the gear icon again, and choose **Paste Component As New** 
+
+1. Back in the _UfoChunks_ prefab, do the same to copy the **Particle System** component this time.
+
+1. **Past Component As New** back in the _PlayerChunks_ prefab.
+
+1. Open the Particle System's **Shape** settings and change the **Position - Y** to 0 to align with the center of the player ship.
+
+1. Up in the general particle system settings change **Start Lifetime** to 4 so this will be a longer explosion in time so it's more dramatic.
+
