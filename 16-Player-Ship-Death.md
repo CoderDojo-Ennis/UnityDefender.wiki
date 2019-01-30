@@ -116,3 +116,5 @@ We don't want the player to die for EVERY collision. Some things shouldn't damag
         }
     }
    ```
+
+   This means we're switching on the tag of what we collided with. If that tag is either "Enemy" or "Terrain" then the ship dies. Otherwise we just write the name of the other object to the debug log.
