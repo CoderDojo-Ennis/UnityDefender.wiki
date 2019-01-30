@@ -1,5 +1,7 @@
 The game looks really cool, but it's not **FUN**. That's because there's no danger. Let's make it possible for the player's ship to be destroyed.
 
+![Ship Death](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/16_ShipDeath.gif)
+
 ## Player Ship Chunks
 
 We'll make another 3D model of the player's ship broken up into pieces the same as we did for the UFO.
