@@ -62,9 +62,13 @@ When the player dies, we need to replace the Player object in the scene with the
 
 1. Open the _Player_ prefab and add a _Die_ script component. Set the **Chunks Prefab** to _PlayerChunks_
 
+## Player Collision
+
+The player now has a way to die (be replaced by a PlayerChunks object), we now want to make this happen when the player collides with something. We could later also have other things that cause a player death, like a laser blast raycast. For now, let's just do a simple collision check.  If the player collides with **anything** (even a UFO chunk), the player dies. We can change this to be more selective later.
+
 1. Create a new **Script** component called _PlayerCollision_
 
-1. Delete the **Start()** and **Update()** functions. And add a function that handles collision events so that if the collides with anything, the player dies. We can change this to be more selective later.
+1. Delete the **Start()** and **Update()** functions. And add a function that handles collision events as below
 
    ```cs
     private void OnCollisionEnter(Collision collision)
