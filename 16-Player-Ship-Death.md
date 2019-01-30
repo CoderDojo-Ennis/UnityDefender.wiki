@@ -4,6 +4,8 @@ The game looks really cool, but it's not **FUN**. That's because there's no dang
 
 We'll make another 3D model of the player's ship broken up into pieces the same as we did for the UFO.
 
+![Ship Chunks](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/16_ShipChunks.jpg)
+
 1. Start **Blender** and delete the cube, light, and camera.
 
 1. **File - Import - Wavefront (.obj)** and select _\Assets\Models\ShipA\shipA_OBJ.obj_ and press the **Import OBJ** button.
@@ -13,3 +15,12 @@ We'll make another 3D model of the player's ship broken up into pieces the same 
 1. **TAB** to get into edit mode and press **SHIFT + D** then **ENTER** to duplicate all of the selected faces. Then press **SPACE** and type **Flip Normals** and **ENTER** so we have faces on the inside of the ship.
 
 1. **ALT + A** to deselect and start selecting faces to break into their own separate meshes
+
+1. From the **File** menu select **Export - FBX** and choose your _\Assets\Models\ShipA\_ folder and give it a name of ShipAChunks
+
+1. Back in Unity, find this model and change the scale to _1/6_ 
+
+1. In the model's **Import Settings - Materials** tab remap to our upgraded ship material, and press **Apply**
+
+## Ship Chunks Prefab
+
