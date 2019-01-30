@@ -137,4 +137,16 @@ Our _UfoChunks_ prefab needs an **Audio Source** with an explosion sound in it. 
 
 1. Change the **Spatial Blend** to _3D_
 
-1. Change the **Volume Rolloff** to _Linear_
+1. Change the **Volume Rolloff** to _Linear_, and the **Max Distance** to 200
+
+## Player Ship and UFO Sounds
+
+While we're on the subject of sounds, now would be a good time to add engine sounds to the player's ship and the UFO.
+
+1. Open your **Assets/Sounds/Engines** folder and preview the sounds. Decide which you want for the UFO and which you want for the Player Ship. I'm using _warp engine engage_0_ and _enginehum_
+
+1. Open the _Player_ prefab and add an **Audio Source** component. Select the AudioClip you've chosen.
+
+1. Turn on **Loop** so it keeps playing. For the player ship, leave Spatial Blend at 2D since we're in the ship.
+
+1. Repeat the above for the UFO prefab, but set the **Spatial Blend** to 3D so we can hear which direction the UFO is. Set the **Volume Rolloff** to _Linear_ and the **Max Distance** to 100
