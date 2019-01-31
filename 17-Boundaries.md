@@ -34,5 +34,7 @@ Because the walls are a prefab, this will be applied to all 4 walls in our scene
 
 ![How High](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/17_HowHigh.webp)
 
+It would be nice to have an altitude indicator. We can also later add other UI elements like a mini-map, scoring, ammo, and fuel. It's good to plan ahead.  We also want to keep in mind split-screen. So let's make a HUD (Heads Up Display) prefab that we can attach to each player's view.
+
 
 
