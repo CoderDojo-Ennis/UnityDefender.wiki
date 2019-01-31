@@ -18,3 +18,21 @@ We originally said we'd limit the player to 200m altitude. While playing the gam
 
 ## Raise the Roof
 
+![Raise the Roof](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/17_RaiseTheRoof.webp)
+
+1. Edit the **Ceiling** object created above and move it up to 400
+
+1. Open the _Boundary Wall_ prefab and in its box collider change the **Center - Y** to _0.5_ and the **Size - Y** to _2_. By doing this we're setting the collider to two times as tall as the mesh. It should look like this
+
+![Wall Collider](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/17_WallColliders.png)
+
+Because the walls are a prefab, this will be applied to all 4 walls in our scene. If you look at your _Land_ prefab, the ceiling collider and the wall colliders should hopefully meet up
+
+![Land Colliders](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/17_LandColliders.png)
+
+## How High Are We?
+
+![How High](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/17_HowHigh.webp)
+
+
+
