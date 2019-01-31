@@ -1,4 +1,3 @@
-* Boundaries
 * Humans
 * UFO UI
 * UFO Scanner
