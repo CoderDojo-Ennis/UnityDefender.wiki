@@ -6,7 +6,7 @@ Once the humans have been abducted, the UFOs will return them to the mothership.
 
 1. Open the prefab editor for the _Mothership_ prefab
 
-1. Set the **Scale - X, Y, and Z** all to 100
+1. Set the **Scale - X and Z** to 100 and **Scale - Y** to 70 to squish it a bit
 
 1. Select the _Low_poly_UFO_ model inside it and change the **Hover Height** to 0. This ship should be very stable.
 
