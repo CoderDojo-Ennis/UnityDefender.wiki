@@ -20,7 +20,7 @@ The reason we created the outer empty game object is because this is going to re
 
 ## Make It Hover
 
-We want the mesh to move up and down slightly to seem that it's levitating. To do this, we'll add a simple script. We get to right some code now. Woot!!
+We want the mesh to move up and down slightly to seem that it's levitating. To do this, we'll add a simple script. We get to write some code now. Woot!!
 
 1. With the inner _Low_poly_UFO_ model selected within our prefab, in the inspector press **Add Component**, click **New Script** and type in _UfoHoverScript_
 
