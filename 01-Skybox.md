@@ -3,7 +3,7 @@ In this step we'll set-up our our sky and ground for the play area.
 # Create Skybox Materials
 1. In your Unity project's Assets folder create a "Skies" folder.
 1. In your web browser go to [this free hdri image collection](https://evermotion.org/articles/show/7928/free-hdri-cd-collection-from-evermotion) 
-   * Download two panoramic sky images you like the look of. 
+   * Download two panoramic sky images you like the look of. Left clicking the preview image will start a download of a zip file containing that skybox. We need the zip file, not the preview image.
    * Save these two zip files onto your desktop.
    * From your desktop right-click one of the zip files and "Extract All"
    * Drag the extracted hdr image from this folder on your desktop into your Unity project's Skies folder
