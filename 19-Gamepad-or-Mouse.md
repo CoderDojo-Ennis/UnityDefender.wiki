@@ -11,6 +11,12 @@ If you plug in a gamepad, you'll see it already mostly works. Since we used the 
        input.y = Input.GetAxis("Vertical") + Input.GetAxis("Mouse Y");
    ```
 
+1. While we're here, in the **Start()** function let's hide the mouse cursor with
+
+   ```cs
+      Cursor.visible = false;
+   ```
+
 1. This works, but the movement isn't smooth enough. Open the **Project Settings** window and select the **Input** tab. For bot **Horizontal** and **Vertical** change **Gravity** to _2_ and **Sensitivity** to 2
 
 ## Shooting
