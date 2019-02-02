@@ -72,7 +72,7 @@ That's all that's needed on that one. It's looking a lot better. But the dome st
 
 1. Select _UFO_texture_ in assets and press **CTRL+D** to duplicate it. Press F2 and rename this to _UFO_Glass_.
 
-1. Select the other texture and change it back from Transparent to Opaque. This will be our metal texture.
+1. Select the original _UFO_texture_ texture that we messed up above and change it back from Transparent to Opaque. This will be our metal texture.
 
 1. In the UFO in your scene, in the **Mesh Renderer** area, expand the **Materials** and change **Element 0** to our _UFO_Glass_ Material.
 
