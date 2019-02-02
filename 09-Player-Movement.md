@@ -50,7 +50,7 @@ Our flight movement is only going to consist of a constant movement in the **For
         Vector2 input;
         input.x = Input.GetAxis("Horizontal");
         input.y = Input.GetAxis("Vertical");
-        return inputXY;
+        return input;
     }
     ```
 
@@ -62,7 +62,7 @@ Our flight movement is only going to consist of a constant movement in the **For
     Vector2 input = GetInput();
     ```
    
-   Next we create a local variable that calculates how much forward movement we want to do in this update. So this is the transform's **Forward** vector (the direction our ship is facing) multiplied by the forward speed, and then multiplied by the amount of time that has passed since the last update.
+   Next we create a local variable that calculates how much forward movement we want to do in this update. So this is the transform's **Forward** vector (the direction our ship is facing) multiplied by the forward speed, and then multiplied by the amount of time that has passed since the last update. Still inside the **Update()** function add this
 
     ```cs
         // Calculate how much forward to move this frame
