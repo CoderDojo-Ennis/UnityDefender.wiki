@@ -1,0 +1,1 @@
+Now that the player's ship can be destroyed, our testing has become more difficult. It's always important to be able to jump into the game after making changes so you can test them out. Often a "God Mode" is required to set-up testing scenarios. We won't worry about that now, but what we do need is to be able to respawn if we happen to get destroyed while testing.
