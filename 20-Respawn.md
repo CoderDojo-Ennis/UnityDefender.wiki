@@ -1,3 +1,5 @@
+![Respawn](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Images/20_Respawn.gif)
+
 Now that the player's ship can be destroyed, our testing has become more difficult. It's always important to be able to jump into the game after making changes so you can test them out. Often a "God Mode" is required to set-up testing scenarios. We won't worry about that now, but what we do need is to be able to respawn if we happen to get destroyed while testing.
 
 We have a generic **Die** behaviour that seems a good place to handle this. But remember that this script destroys the game object that it's attached to. Since it goes away, it won't be able to do any more work.
