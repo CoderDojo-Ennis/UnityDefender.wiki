@@ -14,6 +14,9 @@ We can pick a random X/Z position easily enough, but the tricky part is that the
 1. Create a **public GameObject** variable called DudePrefab. We'll set it's value in the editor to our Dude prefab.
 1. In the start function create a **for** loop for the number of dudes we want to create
 
-todo - create x/y ranges
+todo:
+* create x/y ranges
+* human prefab first
+* spawn ufos (first?) 
 
 
