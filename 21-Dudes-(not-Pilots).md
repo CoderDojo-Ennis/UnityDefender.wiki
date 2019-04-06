@@ -44,6 +44,8 @@ We can pick a random X/Z position easily enough, but the tricky part is that the
 Instead of using the position we generated above for the dude position. We'll use that as the starting point for an invisible temporary ray that we shoot at the ground. IF this hits something, then we'll position a dude at the point where it hit. This is the final code:
 
 ```cs
+    private void SpawnDude()
+    {
         Vector3 position = new Vector3();
         position.x = Random.Range(MinX, MaxX);
         position.z = Random.Range(MinZ, MaxZ);
@@ -55,6 +57,7 @@ Instead of using the position we generated above for the dude position. We'll us
         {
             Instantiate(DudePrefab, hitInfo.point, Quaternion.identity);
         }
+    }
 ```
 
 
