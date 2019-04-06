@@ -3,6 +3,7 @@ In our story, the humans are all distracted by a hypno app that the aliens have 
 We'll create a human prefab and to make the game different every time, we'll sprinkle these randomly around the terrain at startup. We'll make a human spawner object that creates these humans at random positions.
 
 ## Dude Model
+
 ![Dude Model](Images/21_Dude.jpg)
 
 1. Create a _Dude_ folder in your **Assets/Models** folder
@@ -14,23 +15,28 @@ We'll create a human prefab and to make the game different every time, we'll spr
 
 1. Drag the dude model into your **Heirarchy**
 1. Drag the dude from the **Heirarchy** to your **Assets/Prefabs** folder to make a prefab. If it asks if you want Original or Variant, choose Variant.
-1. 
-
-
-
-## Spawning
-
-We can pick a random X/Z position easily enough, but the tricky part is that the ground is uneven. We need a way to pick a random position on our wavy ground that has different and unpredictable Y positions. To solve this problem, we'll do a **RAYCAST**. This means we'll pick a random position _in the air_ above the ground and then cast an invisible ray downwards and find out where it intersects with the ground. We'll then place our human at that position.
-
-![Raycast](https://answers.unity.com/storage/temp/10238-instruction-1.png)
+1. Delete the dude from the **Heirarchy**
 
 ## Dude Spawner
 1. Create a new empty and name it DudeSpawner
 1. Convert this to a prefab by dragging it to the Prefabs folder
 1. Open the prefab version and add a script to it called **DudeSpawner**
-1. Create a **public int** variable called NumberOfDudes and initialize this to 10
+1. Create a **public int** variable called NumberOfDudes and initialize this to 100
 1. Create a **public GameObject** variable called DudePrefab. We'll set it's value in the editor to our Dude prefab.
-1. In the start function create a **for** loop for the number of dudes we want to create
+1. Create a public float variables for: **MinX**, **MaxX**, **MinZ**, **MaxZ**. These will set to the bounds of our play area.
+1. Save the script, then in the Unity editor assign the dude prefab to this script. Set the Min/Max X/Z values to the area that you want them to appear. This isn't necessarily the full size of your terrain. In my case the mountains are very high for about 100m from all sides. So I'm going to use 100 to 900 for both X and Z.
+1. In the start function create a **for** loop for the number of dudes we want to create. Inside that loop, just call the function **SpawnDude()**
+1. Create the private void **SpawnDude()** function
+1. Within this function we need a Vector3 variable called position and assign this to a **new Vector3** object
+1. Set the X and Z values of the **position** variable to a **Random.Range()** with the appropriate Min/Max values
+1. Set the Y value to just 200 for now. We'll fix this later
+1. **Instantiate** a _Dude Prefab_ with the position calculated above and **Quaternion.Identity** (no rotation)
+
+Run the game and you should see some guys floating in the air.
+
+We can pick a random X/Z position easily enough, but the tricky part is that the ground is uneven. We need a way to pick a random position on our wavy ground that has different and unpredictable Y positions. To solve this problem, we'll do a **RAYCAST**. This means we'll pick a random position _in the air_ above the ground and then cast an invisible ray downwards and find out where it intersects with the ground. We'll then place our human at that position.
+
+![Raycast](https://answers.unity.com/storage/temp/10238-instruction-1.png)
 
 todo:
 * create x/y ranges
