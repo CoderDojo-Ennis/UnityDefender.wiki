@@ -24,7 +24,7 @@ This will just be a simple bloody explosion that destroys itself when it complet
 1. Open the Dude prefab and add a **Die** script.
 1. Set the **Chunks Prefab** to our _DudeDeath_ prefab
 1. Add a **Box Collider** component to the dude, so that the raycast can see him
-1. Position/Size the green collider box so that it just fits our guy
+1. Position/Size the green collider box so that it just fits our guy. It's best to do this in ISO view mode looking straight on from the various directions rather than trying to do it in a 3D perspective view.
 
 I'll look the other way and trust you aren't going to intentionally shoot some of your dudes now.
 
