@@ -4,6 +4,7 @@ Sadly, they have to face danger.
 
 This will just be a simple bloody explosion that destroys itself when it completes.
 
+![Gibs](https://vignette.wikia.nocookie.net/doom/images/4/48/Gibs_anim.gif/revision/latest?cb=20190115150002)
 1. Create an _Empty_ in the Game Scene **Heirarchy** and call it DudeDeath
 1. Drag this to the **Prefabs** folder, and delete it from the heirarchy
 1. Open the prefab editor for the DudeDeath
@@ -27,4 +28,10 @@ This will just be a simple bloody explosion that destroys itself when it complet
 1. Position/Size the green collider box so that it just fits our guy. It's best to do this in ISO view mode looking straight on from the various directions rather than trying to do it in a 3D perspective view.
 
 I'll look the other way and trust you aren't going to intentionally shoot some of your dudes now.
+
+## Bonus
+
+Add a sound to the DudeDeath prefab. A squish or a scream might work.
+
+If you want it to be really gross, you could do the same as we did with the ship and ufo models: Create another model of the dude with separate meshes for his different parts. You could then add a UfoExplode script (or a similar one for the dude) to make the bits go flying.
 
