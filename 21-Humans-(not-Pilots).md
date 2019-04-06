@@ -3,6 +3,7 @@ In our story, the humans are all distracted by a hypno app that the aliens have 
 We'll create a human prefab and to make the game different every time, we'll sprinkle these randomly around the terrain at startup. We'll make a human spawner object that creates these humans at random positions.
 
 ## Dude Model
+![Dude Model](Images/21_Dude.jpg)
 
 1. Create a _Dude_ folder in your **Assets/Models** folder
 1. Download this zipped model file: [Dude Model](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Assets/Models/Dude.zip)
