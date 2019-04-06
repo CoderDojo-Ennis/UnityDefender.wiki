@@ -4,11 +4,16 @@ We'll create a human prefab and to make the game different every time, we'll spr
 
 ## Dude Model
 
-1. Create a _Humans _folder in your **Assets/Models** folder
+1. Create a _Dude_ folder in your **Assets/Models** folder
 1. Download this zipped model file: [Dude Model](https://raw.githubusercontent.com/wiki/CoderDojo-Ennis/UnityDefender/Assets/Models/Dude.zip)
-1. Unzip the contents of that file into your **Assets/Models/Humans** folder
+1. Unzip the contents of that file into your **Assets/Models/Dude** folder
+1. Unity go to that folder and you'll see the model and all of his materials. You can change the materials, and these will be applied to the model.  I chose bright colors for his clothes to make him easier to spot from a distance.
 
 # Dude Prefab
+
+1. Drag the dude model into your **Heirarchy**
+1. Drag the dude from the **Heirarchy** to your **Assets/Prefabs** folder to make a prefab. If it asks if you want Original or Variant, choose Variant.
+1. 
 
 
 
