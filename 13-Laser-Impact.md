@@ -68,6 +68,8 @@ If we hit a UFO it will eventually explode. But I think no matter what we hit (g
 
 1. Change the **Start Lifetime** to _0.3_. This is the number of seconds a particle will live.
 
+1. Make sure **Looping** is not checked. We want a single burst of particles, and then the system to go away.
+
 1. Set **Start Speed** to 30. We want the particles to fly off quickly.
 
 1. I think the particles should shrink away rather than just disappear. So turn on the **Size Over Lifetime** and change the shape to a downward ramp.
