@@ -39,6 +39,8 @@ Run the game and you should see some guys floating in the air.
 
 We can pick a random X/Z position easily enough, but the tricky part is that the ground is uneven. We need a way to pick a random position on our wavy ground that has different and unpredictable Y positions. To solve this problem, we'll do a **RAYCAST**. This means after we have a random position _in the air_ above the ground and then cast an invisible ray downwards and find out where it intersects with the ground. We'll then place our human at that position.
 
+This works the same way as what we did with the laser to detect if it hit a UFO.
+
 ![Raycast](https://answers.unity.com/storage/temp/10238-instruction-1.png)
 
 Instead of using the position we generated above for the dude position. We'll use that as the starting point for an invisible temporary ray that we shoot at the ground. IF this hits something, then we'll position a dude at the point where it hit. This is the final code:
@@ -51,8 +53,7 @@ Instead of using the position we generated above for the dude position. We'll us
         position.z = Random.Range(MinZ, MaxZ);
         position.y = 200;
 
-        RaycastHit hitInfo;
-        bool isHit = Physics.Raycast(position, Vector3.down, out hitInfo, 300);
+        bool isHit = Physics.Raycast(position, Vector3.down, out RaycastHit hitInfo, 300);
         if (isHit)
         {
             Instantiate(DudePrefab, hitInfo.point, Quaternion.identity);
