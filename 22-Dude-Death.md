@@ -22,7 +22,7 @@ This will just be a simple bloody explosion that destroys itself when it complet
 ## Not Invincible
 
 1. Open the Dude prefab and add a **Die** script.
-1. Set the **Chunks Prefab** to our _DudeDeath _prefab
+1. Set the **Chunks Prefab** to our _DudeDeath_ prefab
 1. Add a **Box Collider** component to the dude, so that the raycast can see him
 1. Position/Size the green collider box so that it just fits our guy
 
